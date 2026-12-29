@@ -269,6 +269,8 @@ it('reviews new and missing approval, dispatch and response edges together', () 
       'bindDispatch callTool callToolOrTask forwardRequest readResource settings.resolveExternal',
     'src/main/ai/mcp/connections/ClientMcpConnection.ts': 'callTool callToolOrTask readResource',
     'src/main/ai/mcp/createMcpBridgeServer.ts': 'callTool callToolWithTaskSupport getResource',
+    'src/main/ai/mcp/hostedMcp.ts': 'callTool',
+    'src/main/ai/mcp/hostedMount.ts': 'settings.resolveExternal',
     'src/main/ai/mcp/localAgentCapabilityBridge.ts':
       'createMcpBridgeServer mcpApproval.approveLocalLeasedMcpTool mcpApproval.isLocalExternalMcpToolVisible mcpApproval.isLocalHeadlessBuiltinToolExposed',
     'src/main/ai/mcp/mcpAppLaunch.ts': 'getResource settings.resolveExternal',
